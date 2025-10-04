@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About Me - Izzat Ikram</title>
+
+  <link rel="stylesheet" href="fluid.css"  media="(max-width:600px)">
+  <link rel="stylesheet" href="tablet.css" media="(min-width:601px) and (max-width:992px)">
+  <link rel="stylesheet" href="style.css"  media="(min-width:993px)">
+
+  <script src="video.js" defer></script>
+</head>
+<body>
+  <div id="wrapper">
+    <header>
+      <h1>About Me</h1>
+      <p>Izzat Ikram</p>
+      <nav>
+        <a href="Home.html">Home</a> |
+        <a href="About Me.html">About Me</a> |
+        <a href="Contact.html">Contact</a> |
+        <a href="Projects.html">Projects</a>
+      </nav>
+    </header>
+
+    <main>
+      <img src="me.jpg" alt="Portrait of Izzat Ikram" width="240" height="240">
+
+      <p>I’m Izzat Ikram, studying Networking & IT Security at Ontario Tech.
+      I like keeping things simple, small web pages, tidy notes, good food, hanging out with friends and labs that actually work.</p>
+
+      <video id="video" width="320" height="240" controls preload="metadata" poster="poster_final.jpg">
+        <source src="intro_final.mp4" type="video/mp4">
+      </video>
+
+      <p><button onclick="playPause()">Play or Pause the Video</button></p>
+    </main>
+  </div>
+</body>
+</html>
